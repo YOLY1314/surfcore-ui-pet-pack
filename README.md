@@ -8,7 +8,7 @@ SurfCore（[Mieksido/surfcore](https://github.com/Mieksido/surfcore)）的 **UI 
 
 ![桌宠](preview-pet.png)
 
-> 截图里的角色只是**演示用的示例**，模型文件不在包内。实际使用请导入你自己拥有授权的任意 Live2D 模型。
+> ⚠️ **示例图**：截图中的角色仅用于演示，**模型文件不在包内**。本插件**不附带任何 Live2D 模型**，需要你自己下载或购买并拥有授权——任何 Live2D 模型都可以导入。
 
 ![界面（浅色）](preview-light.png)
 

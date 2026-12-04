@@ -4,7 +4,11 @@ SurfCore（[Mieksido/surfcore](https://github.com/Mieksido/surfcore)）的 **UI 
 
 本仓库是**补丁**，不是独立插件，不能单独运行。它作用于你已有的 SurfCore 仓库根目录。
 
-![预览](preview-light.png)
+## 预览
+
+![桌宠](preview-pet.png)
+
+![界面（浅色）](preview-light.png)
 
 ## 包含什么
 

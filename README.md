@@ -71,6 +71,14 @@ node .\apply.mjs --repo "D:\Projects\surfcore" --rollback "<apply 输出中的�
 | 目标系统 | Windows 10/11；SC 仓库要求 Node.js ≥ 22.13 |
 | DSH | 0.2.1-rc.2 或更新；侧栏入口由 UI 包提供 |
 
+## 来源与致谢
+
+| 角色 | 说明 |
+| --- | --- |
+| **原版基础** | 本包在小北只会摆烂的原版桌宠 / UI 基础上改动而成；上游基线仓库 [Mieksido/surfcore](https://github.com/Mieksido/surfcore)，源码快照 `a1a8f27` |
+| **Live2D 模型** | 神宫良子 —— 模型文件**不在本仓库内**，本包不随附任何模型，使用者需自行获取并遵守模型作者的授权条款 |
+| **本包开发者** | 云落谪（YOLY1314）、轩然 |
+
 ## 许可
 
 源码 MIT，见 [LICENSE](LICENSE)。第三方运行组件另见各 zip 内的 `THIRD-PARTY-NOTICES.md` 与 `licenses/`。

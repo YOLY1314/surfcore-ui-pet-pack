@@ -6,3 +6,6 @@
 .surfcore-integration-backups/
 
 node_modules/
+
+# Release 附件（发布时用，不入库）
+/_release/

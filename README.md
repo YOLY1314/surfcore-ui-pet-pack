@@ -4,6 +4,8 @@ SurfCore（[Mieksido/surfcore](https://github.com/Mieksido/surfcore)）的 **UI 
 
 本仓库只是一个**扩展包（补丁）**：不含 SurfCore 本体，不能单独运行，需要应用到你已有的 SurfCore 仓库根目录。
 
+> 基于 **小北只会摆烂** 的原版桌宠 / UI 改动而成 ｜ 本扩展包开发者：**云落谪（YOLY1314）**、**轩然**
+
 ## 预览
 
 ![桌宠](preview-pet.png)
@@ -19,7 +21,7 @@ SurfCore（[Mieksido/surfcore](https://github.com/Mieksido/surfcore)）的 **UI 
 | `surfcore-ui-integration.zip` | UI 集成补丁：主侧栏唯一入口、`client.js` 替换、侧栏与 main 注册迁移 |
 | `surfcore-desktop-integration.zip` | 桌面集成补丁：桌宠后端源码、独立 Electron 外壳、专项测试 |
 | `pet-pack.zip` | 已构建的**无模型**桌宠运行包，填进 SC 的桌宠「安装来源」 |
-| `preview-light.png` / `preview-dark.png` | 预览图 |
+| `preview-pet.png` / `preview-light.png` / `preview-dark.png` | 预览图 |
 | `BUILD-REPORT.json` / `TEST-REPORT.json` / `VERIFICATION.json` | 构建与验证记录 |
 | `SHA256SUMS.txt` | 外部校验值 |
 | `INSTALL-FOR-DSH.md` | 给 DSH 会话代安装的操作说明 |
@@ -49,6 +51,14 @@ node .\desktop\verify-install.mjs --repo "D:\Projects\surfcore" --dsh-home "$env
 - 重复应用同一包会返回 `already-applied`，不会二次写入。
 - 原文件与记录保存在目标仓库 `.surfcore-integration-backups/<备份ID>/`。
 
+## 校验下载
+
+```powershell
+certutil -hashfile .\surfcore-ui-integration.zip SHA256
+```
+
+把输出和 `SHA256SUMS.txt` 里对应的值比一下，对得上再安装。
+
 ## 缺少的东西（需自备）
 
 本包**不包含**以下内容：
@@ -62,8 +72,10 @@ node .\desktop\verify-install.mjs --repo "D:\Projects\surfcore" --dsh-home "$env
 
 ## 回滚
 
+回滚同样要在解压出来的目录里执行：
+
 ```powershell
-node .\apply.mjs --repo "D:\Projects\surfcore" --rollback "<apply 输出中的备份ID>"
+node .\desktop\apply.mjs --repo "D:\Projects\surfcore" --rollback "<apply 输出中的备份ID>"
 ```
 
 回滚会先确认目标未被再次修改，再恢复原文件；被替换的新文件留在备份中。

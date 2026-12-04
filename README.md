@@ -1,0 +1,76 @@
+# SurfCore UI + 桌宠整合包
+
+SurfCore（[Mieksido/surfcore](https://github.com/Mieksido/surfcore)）的 **UI 侧栏重构 + 桌面桌宠** 补丁包。
+
+本仓库是**补丁**，不是独立插件，不能单独运行。它作用于你已有的 SurfCore 仓库根目录。
+
+![预览](preview-light.png)
+
+## 包含什么
+
+| 文件 | 作用 |
+| --- | --- |
+| `surfcore-ui-integration.zip` | UI 集成补丁：主侧栏唯一入口、`client.js` 替换、侧栏与 main 注册迁移 |
+| `surfcore-desktop-integration.zip` | 桌面集成补丁：桌宠后端源码、独立 Electron 外壳、专项测试 |
+| `pet-pack.zip` | 已构建的**无模型**桌宠运行包，填进 SC 的桌宠「安装来源」 |
+| `preview-light.png` / `preview-dark.png` | 预览图 |
+| `BUILD-REPORT.json` / `TEST-REPORT.json` / `VERIFICATION.json` | 构建与验证记录 |
+| `SHA256SUMS.txt` | 外部校验值 |
+| `INSTALL-FOR-DSH.md` | 给 DSH 会话代安装的操作说明 |
+| `desktop.README.md` / `ui.README.md` | 两部分的详细说明 |
+
+## 安装
+
+> 安装脚本在**两个 integration zip 内部**，外层文件夹里没有 `apply.mjs`。
+
+```powershell
+# 1) 解压对应的 integration zip
+Expand-Archive .\surfcore-desktop-integration.zip -DestinationPath .\desktop
+Expand-Archive .\surfcore-ui-integration.zip -DestinationPath .\ui
+
+# 2) 检查（只读，不写目标）
+node .\desktop\apply.mjs --repo "D:\Projects\surfcore" --check
+
+# 3) 应用
+node .\desktop\apply.mjs --repo "D:\Projects\surfcore" --apply
+
+# 4) 只读校验
+node .\desktop\verify-install.mjs --repo "D:\Projects\surfcore" --dsh-home "$env:USERPROFILE\.dsh"
+```
+
+- `--repo` 必须是**完整的 SC 仓库根目录**，不是 `~/.dsh/plugins` 里的链接目录，也不是桌宠运行目录。
+- 建议先应用 desktop 包，需要新界面时再应用 UI 包（UI 包提供完整模型管理工作台）。
+- 重复应用同一包会返回 `already-applied`，不会二次写入。
+- 原文件与记录保存在目标仓库 `.surfcore-integration-backups/<备份ID>/`。
+
+## 缺少的东西（需自备）
+
+本包**不包含**以下内容：
+
+- **Live2D 模型**（`privateAssetsIncluded: false`）—— 首次使用必须先导入自己有权使用的模型
+- **Live2D Cubism Core** —— 从[官方渠道](https://www.live2d.com/en/sdk/download/web/)获取，放入运行目录 `web/vendor/live2dcubismcore.min.js`
+- **Electron 二进制** —— 通过 SC 自带的检测或安装流程获取
+- 外部纹理、预设皮肤、令牌、角色/记忆/聊天记录
+
+裸运行包没有默认角色，首次启动后需要先导入模型。
+
+## 回滚
+
+```powershell
+node .\apply.mjs --repo "D:\Projects\surfcore" --rollback "<apply 输出中的备份ID>"
+```
+
+回滚会先确认目标未被再次修改，再恢复原文件；被替换的新文件留在备份中。
+
+## 基线
+
+| 项目 | 值 |
+| --- | --- |
+| 已核对上游提交 | `0ce8580048d3dddb21860114edb8b115d5d79d1e` |
+| 功能源码快照 | `a1a8f27008396275fb0e2ed3b37684c1ffcddead` |
+| 目标系统 | Windows 10/11；SC 仓库要求 Node.js ≥ 22.13 |
+| DSH | 0.2.1-rc.2 或更新；侧栏入口由 UI 包提供 |
+
+## 许可
+
+源码 MIT，见 [LICENSE](LICENSE)。第三方运行组件另见各 zip 内的 `THIRD-PARTY-NOTICES.md` 与 `licenses/`。

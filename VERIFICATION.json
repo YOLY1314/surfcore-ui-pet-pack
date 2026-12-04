@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "sourceRef": "a1a8f27008396275fb0e2ed3b37684c1ffcddead",
+  "audit": "172/172",
+  "installManifest": {
+    "files": 953,
+    "problems": 0
+  },
+  "browser": [
+    "legacy",
+    "enhanced",
+    "unauthorized",
+    "missing-memory",
+    "full-panel-light-with-stale-CSS",
+    "full-panel-dark-with-stale-CSS"
+  ],
+  "integration": [
+    "recursive ZIP asset/privacy scan and per-file SHA-256",
+    "check/apply/idempotence in order desktop,ui",
+    "backend dependency closure and main-sidebar UI contract",
+    "fork modification protection and exact rollback",
+    "check/apply/idempotence in order ui,desktop",
+    "backend dependency closure and main-sidebar UI contract",
+    "fork modification protection and exact rollback",
+    "Windows CRLF downstream application",
+    "read-only install verification, external launcher/settings detection",
+    "upgrade previously applied packages using unmodified managed-file records",
+    "actual upstream host activation, protected routes and appearance persistence",
+    "runtime ZIP accepted by downstream install package guards",
+    "exported desktop source regression tests"
+  ],
+  "remoteMachineModified": false,
+  "externalVbsRepaired": false,
+  "actualDshRestarted": false
+}

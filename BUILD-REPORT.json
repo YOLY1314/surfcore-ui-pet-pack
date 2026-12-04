@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/Mieksido/surfcore",
+  "sourceRef": "a1a8f27008396275fb0e2ed3b37684c1ffcddead",
+  "upstreamRef": "0ce8580048d3dddb21860114edb8b115d5d79d1e",
+  "desktop": {
+    "file": "surfcore-desktop-integration.zip",
+    "sha256": "a2cdd59553a5bed804c7f5a87254a9181f3769312a9e077f0c3c94f885a00683",
+    "bytes": 1052763,
+    "entries": 108
+  },
+  "ui": {
+    "file": "surfcore-ui-integration.zip",
+    "sha256": "b073fccca68a14a1cf07f175ccef7c30368f0fcb75990fd20aa1368759908dd3",
+    "bytes": 338302,
+    "entries": 11
+  },
+  "standaloneRuntime": "pet-pack.zip",
+  "privateAssetsIncluded": false
+}

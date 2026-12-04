@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "upstreamRef": "0ce8580048d3dddb21860114edb8b115d5d79d1e",
+  "sourceRef": "a1a8f27008396275fb0e2ed3b37684c1ffcddead",
+  "checks": [
+    "recursive ZIP asset/privacy scan and per-file SHA-256",
+    "check/apply/idempotence in order desktop,ui",
+    "backend dependency closure and main-sidebar UI contract",
+    "fork modification protection and exact rollback",
+    "check/apply/idempotence in order ui,desktop",
+    "backend dependency closure and main-sidebar UI contract",
+    "fork modification protection and exact rollback",
+    "Windows CRLF downstream application",
+    "read-only install verification, external launcher/settings detection",
+    "upgrade previously applied packages using unmodified managed-file records",
+    "actual upstream host activation, protected routes and appearance persistence",
+    "runtime ZIP accepted by downstream install package guards",
+    "exported desktop source regression tests"
+  ],
+  "fixture": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\sc-components-test-9xlvmkts"
+}

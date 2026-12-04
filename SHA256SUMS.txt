@@ -1,2 +1,3 @@
 a2cdd59553a5bed804c7f5a87254a9181f3769312a9e077f0c3c94f885a00683  surfcore-desktop-integration.zip
 b073fccca68a14a1cf07f175ccef7c30368f0fcb75990fd20aa1368759908dd3  surfcore-ui-integration.zip
+3af878e523cbeddeae6251734bf7c2949975db07c5fbf9df7979b6940783a995  pet-pack.zip

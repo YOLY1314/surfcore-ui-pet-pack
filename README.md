@@ -12,7 +12,18 @@ SurfCore（[Mieksido/surfcore](https://github.com/Mieksido/surfcore)）的 **UI 
 
 > ⚠️ **示例图**：截图中的角色仅用于演示，**模型文件不在包内**。本插件**不附带任何 Live2D 模型**，需要你自己下载或购买并拥有授权——任何 Live2D 模型都可以导入。
 
-![界面（浅色）](preview-light.png)
+界面截图（浅色 / 深色）：
+
+| 浅色 | 深色 |
+| --- | --- |
+| ![界面（浅色）](preview-light.png) | ![界面（深色）](preview-dark.png) |
+
+## 下载
+
+- **整包**：从 [Releases](https://github.com/YOLY1314/surfcore-ui-pet-pack/releases/latest) 下载 `surfcore-ui-pet-pack-v*.zip`
+- **分件**：直接下载下表里的三个 zip
+
+固定链接（始终指向最新版）：`https://github.com/YOLY1314/surfcore-ui-pet-pack/releases/latest`
 
 ## 包含什么
 
@@ -95,6 +106,10 @@ node .\desktop\apply.mjs --repo "D:\Projects\surfcore" --rollback "<apply 输出
 | --- | --- |
 | **原版基础** | 本包在小北只会摆烂的原版桌宠 / UI 基础上改动而成；上游基线仓库 [Mieksido/surfcore](https://github.com/Mieksido/surfcore)，源码快照 `a1a8f27` |
 | **本包开发者** | 云落谪（YOLY1314）、轩然 |
+
+## 问题反馈
+
+装不上、报错、有建议，开个 [Issue](https://github.com/YOLY1314/surfcore-ui-pet-pack/issues) 就行。
 
 ## 许可
 

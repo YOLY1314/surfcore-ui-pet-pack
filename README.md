@@ -8,6 +8,8 @@ SurfCore（[Mieksido/surfcore](https://github.com/Mieksido/surfcore)）的 **UI 
 
 ![桌宠](preview-pet.png)
 
+> 截图里的角色只是**演示用的示例**，模型文件不在包内。实际使用请导入你自己拥有授权的任意 Live2D 模型。
+
 ![界面（浅色）](preview-light.png)
 
 ## 包含什么
@@ -51,12 +53,12 @@ node .\desktop\verify-install.mjs --repo "D:\Projects\surfcore" --dsh-home "$env
 
 本包**不包含**以下内容：
 
-- **Live2D 模型**（`privateAssetsIncluded: false`）—— 首次使用必须先导入自己有权使用的模型
+- **Live2D 模型**（`privateAssetsIncluded: false`）—— 本包**不含任何模型**。任何 Live2D 模型都能导入，不绑定特定角色
 - **Live2D Cubism Core** —— 从[官方渠道](https://www.live2d.com/en/sdk/download/web/)获取，放入运行目录 `web/vendor/live2dcubismcore.min.js`
 - **Electron 二进制** —— 通过 SC 自带的检测或安装流程获取
 - 外部纹理、预设皮肤、令牌、角色/记忆/聊天记录
 
-裸运行包没有默认角色，首次启动后需要先导入模型。
+裸运行包没有默认角色，首次启动后需要自己导入模型——用你自己下载或购买的、有授权的模型即可。
 
 ## 回滚
 
@@ -80,7 +82,6 @@ node .\apply.mjs --repo "D:\Projects\surfcore" --rollback "<apply 输出中的�
 | 角色 | 说明 |
 | --- | --- |
 | **原版基础** | 本包在小北只会摆烂的原版桌宠 / UI 基础上改动而成；上游基线仓库 [Mieksido/surfcore](https://github.com/Mieksido/surfcore)，源码快照 `a1a8f27` |
-| **Live2D 模型** | 神宫良子 —— 模型文件**不在本仓库内**，本包不随附任何模型，使用者需自行获取并遵守模型作者的授权条款 |
 | **本包开发者** | 云落谪（YOLY1314）、轩然 |
 
 ## 许可

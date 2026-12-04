@@ -1,8 +1,8 @@
-# SurfCore UI + 桌宠整合包
+# SurfCore UI + 桌宠扩展包
 
-SurfCore（[Mieksido/surfcore](https://github.com/Mieksido/surfcore)）的 **UI 侧栏重构 + 桌面桌宠** 补丁包。
+SurfCore（[Mieksido/surfcore](https://github.com/Mieksido/surfcore)）的 **UI 侧栏重构 + 桌面桌宠** 扩展包。
 
-本仓库是**补丁**，不是独立插件，不能单独运行。它作用于你已有的 SurfCore 仓库根目录。
+本仓库只是一个**扩展包（补丁）**：不含 SurfCore 本体，不能单独运行，需要应用到你已有的 SurfCore 仓库根目录。
 
 ## 预览
 
